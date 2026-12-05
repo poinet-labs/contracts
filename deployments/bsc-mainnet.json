@@ -1,0 +1,64 @@
+{
+  "chainId": 56,
+  "market": "0x326e30a03acfd54e402ffeffc111bd625f3b4612",
+  "treasury": "0xcda3ef1971e927e6d1c95ace19a8720ab652a0fd",
+  "vault": "0x2C3b17f0FaFF66e6145251261588B6c8b73A1B7A",
+  "admin": "0x2A6317D145018C5B6183219Fe4bD28721BfFF38b",
+  "signer": "0x92a36A79eac7e9979048Ef1Ed18d8b634Ed94061",
+  "deployBlock": 137512968,
+  "transactions": [
+    {
+      "tx": "0x9492994ea1e8e6c5329d3315c4157b702032743dd96389c6bb5eeb733d7b64cd",
+      "block": 137512958,
+      "contract": "0xcda3ef1971e927e6d1c95ace19a8720ab652a0fd",
+      "gasUsed": 452541,
+      "action": "deployTreasury"
+    },
+    {
+      "tx": "0x8564daa5f73380dafae240aa983a67f50be5e08863426e7c0d383f4c21a0ffe2",
+      "block": 137512968,
+      "contract": "0x326e30a03acfd54e402ffeffc111bd625f3b4612",
+      "gasUsed": 2419437,
+      "action": "deployMarket"
+    },
+    {
+      "tx": "0x5fa9bb7cfc918db5509934700cc0a0fda9e885373dbe61ce0e89b71e88969510",
+      "block": 137513123,
+      "contract": null,
+      "gasUsed": 51495,
+      "action": "grantPublishSigner"
+    },
+    {
+      "tx": "0x7c8c750458e35add0e3a285bdf8398e71d5b374333bab191b7647ee092b40e3e",
+      "block": 137513132,
+      "contract": null,
+      "gasUsed": 51507,
+      "action": "grantImporter"
+    },
+    {
+      "tx": "0x1669890b4b7b1f05715366497675869fd215ed463b88744d432708e3a839cc6e",
+      "block": 137513138,
+      "contract": null,
+      "gasUsed": 51507,
+      "action": "grantVerifier"
+    },
+    {
+      "tx": "0x44d2f020f3971fee9b4e6acf64180d9ccb99ce42e19fd89b81842934b9eb701d",
+      "block": 137513148,
+      "contract": null,
+      "gasUsed": 74423,
+      "action": "configureBnb"
+    },
+    {
+      "tx": "0x7af4dadb453a10769b11c8b3160c96fa3242cda2d1f15ec9308d469dfa7a6708",
+      "block": 137513157,
+      "contract": null,
+      "gasUsed": 77129,
+      "action": "configureUsdc"
+    }
+  ],
+  "nativeCreateFeeWei": "1000000000000000",
+  "usdc": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+  "minimumUsdcBountyBaseUnits": "1000000000000000000",
+  "requireInitialBounty": false
+}

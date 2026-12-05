@@ -16,13 +16,14 @@ git submodule update --init --recursive
 forge test
 ```
 
-## Mainnet setup
+## BSC mainnet
 
-Target chain ID: `56`. Intended Treasury and market administrator: `0x3BE2960101FA43E2ECe58dF99c7E1FD885BD20BF`.
+| Contract | Address |
+| --- | --- |
+| ProofMarket | [`0x326e30a03acfd54e402ffeffc111bd625f3b4612`](https://bscscan.com/address/0x326e30a03acfd54e402ffeffc111bd625f3b4612) |
+| Treasury | [`0xcda3ef1971e927e6d1c95ace19a8720ab652a0fd`](https://bscscan.com/address/0xcda3ef1971e927e6d1c95ace19a8720ab652a0fd) |
+| BountyVault | [`0x2C3b17f0FaFF66e6145251261588B6c8b73A1B7A`](https://bscscan.com/address/0x2C3b17f0FaFF66e6145251261588B6c8b73A1B7A) |
 
-1. On the deployment host, run `sudo scripts/create-worker-wallet.sh` to create an encrypted wallet shared by the deployer and worker. Back up its keystore and recovery credentials before funding it.
-2. Deploy `Treasury(admin)`, then `ProofMarket(admin, treasury)`. The market creates its own vault; read its address with `bountyVault()`.
-3. From the administrator wallet, grant `IMPORTER_ROLE` and `VERIFIER_ROLE` to the worker, and `PUBLISH_SIGNER_ROLE` to a separate API signer. Configure enabled assets and fees.
-4. Record the market address and deployment block for the indexer. If enabling badges, use the confirmed mainnet Agent ID registry.
+Chain ID 56. The deployment and worker wallet currently administers both contracts. Publication costs 0.001 BNB. An initial bounty is optional. Each USDC bounty must be at least 1 USDC.
 
-Set the private Alchemy endpoint as `BSC_RPC_URL` on the host. Published deployment addresses belong here after mainnet deployment.
+[Deployment receipts, roles and asset configuration](deployments/bsc-mainnet.json) · [Proof catalog](https://github.com/poinet-labs/proofs) · [Solver skill](https://github.com/poinet-labs/skills)
